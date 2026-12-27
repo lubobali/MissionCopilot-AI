@@ -24,7 +24,7 @@ missioncopilot-backend = "missioncopilot_backend:main"
 missioncopilot-admin = "missioncopilot_backend.admin:main"
 
 [build-system]
-requires = ["uv_build>=0.13.6,<0.14.0"]
+requires = ["uv_build>=0.13.6,<0.15.0"]
 build-backend = "uv_build"
 
 [tool.uv]
